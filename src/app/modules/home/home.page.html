@@ -1,0 +1,32 @@
+
+
+<ion-header [translucent]="true">
+  <ion-toolbar color="primary">
+    <ion-title>
+      <ion-icon name="home-outline"></ion-icon>
+      Inicio
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+
+
+  <ion-card class="welcome-card">
+    <div class="image-container">
+      <img [src]="imagen" alt="Imagen de perfil">
+    </div>
+
+    <ion-card-header>
+      <ion-card-title>
+        <h1>¡Hola, {{ nombre }}!</h1>
+      </ion-card-title>
+    </ion-card-header>
+  </ion-card>
+
+  
+  <app-info-usuario></app-info-usuario>
+  <app-info-pago></app-info-pago>
+  <app-info-datos></app-info-datos>
+
+</ion-content>

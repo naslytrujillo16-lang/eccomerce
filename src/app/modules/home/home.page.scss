@@ -1,0 +1,147 @@
+
+
+
+ion-content {
+  --background: #999d9e;
+}
+
+
+ion-toolbar {
+  --background: #81aadb;
+  --color: white;
+
+  ion-title {
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+}
+
+
+.welcome-card {
+  background: white;
+  border-radius: 10px;
+  margin: 15px 0 20px;
+  padding: 15px 0; 
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+  .image-container {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto;
+    border-radius: 10%;
+    overflow: hidden;
+    border: 3px solid #353f52;
+    background: #6e6c6c;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  ion-card-header {
+    padding: 10px 15px 0;
+    text-align: center;
+  }
+
+  ion-card-title h1 {
+    font-size: 22px;
+    color: #333;
+    margin: 5px 0 0;
+    font-weight: 500;
+  }
+
+}
+
+
+app-info-usuario,
+app-info-pago,
+app-info-datos {
+  display: block;
+  margin-bottom: 15px;
+
+
+  ::ng-deep ion-card {
+    border-radius: 8px !important;
+    margin: 0 !important;
+    box-shadow: 0 2px 4px rgba(34, 33, 33, 0.1) !important;
+
+    ion-card-header {
+      background: #629b97 !important;
+      color: white !important;
+      padding: 12px !important;
+
+      ion-card-title {
+        color: white !important;
+        font-size: 16px !important;
+        font-weight: bold !important;
+      }
+    }
+
+    ion-card-content {
+      padding: 12px !important;
+      background: white;
+    }
+  }
+}
+
+
+.ion-padding {
+  padding: 20px;
+}
+
+
+
+app-info-usuario,
+app-info-pago,
+app-info-datos {
+
+
+  ::ng-deep ion-button {
+    margin: 5px auto;
+    display: block;
+    width: fit-content;
+    min-width: 120px;
+    --background: #000000;
+    --color: white;
+    --border-radius: 8px;
+
+
+    &[disabled] {
+      --background: #cccccc;
+      opacity: 0.7;
+    }
+  }
+
+
+  ::ng-deep ion-button[fill="outline"] {
+    --background: transparent;
+    --color: #346834;
+    --border-color: #4CAF50;
+    --border-width: 2px;
+
+    &:hover {
+      --background: rgba(76, 175, 80, 0.1);
+    }
+  }
+
+  // Botones de tamaño pequeño
+  ::ng-deep ion-button[size="small"] {
+    --border-radius: 6px;
+    font-size: 12px;
+    min-width: 80px;
+  }
+
+  // Botones de tamaño grande
+  ::ng-deep ion-button[size="large"] {
+    --border-radius: 10px;
+    font-size: 16px;
+    min-width: 150px;
+    height: 50px;
+  }
+}
+
+

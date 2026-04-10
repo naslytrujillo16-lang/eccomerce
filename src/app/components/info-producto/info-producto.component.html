@@ -1,0 +1,71 @@
+<div class="win-wrapper">
+
+  <div class="win-window">
+
+    <div class="win-titlebar">
+      <span class="win-title">🖥️ Productos</span>
+      <div class="win-buttons">
+        <span class="win-btn">_</span>
+        <span class="win-btn">□</span>
+        <span class="win-btn">✕</span>
+      </div>
+    </div>
+
+    <div class="win-body">
+      <div class="win-inner">
+        <div class="form-grid">
+
+          <div class="field">
+            <label>ID del Producto</label>
+            <ion-input [(ngModel)]="id" class="win-input"></ion-input>
+          </div>
+
+          <div class="field">
+            <label>Título</label>
+            <ion-input [(ngModel)]="title" class="win-input"></ion-input>
+          </div>
+
+          <div class="field">
+            <label>Precio ($)</label>
+            <ion-input type="number" [(ngModel)]="price" class="win-input"></ion-input>
+          </div>
+
+          <div class="field">
+            <label>Categoría</label>
+            <ion-input [(ngModel)]="category" class="win-input"></ion-input>
+          </div>
+
+          <div class="field full-width">
+            <label>Descripción Corta</label>
+            <ion-input [(ngModel)]="description" class="win-input"></ion-input>
+          </div>
+
+          <div class="field full-width">
+            <label>URL de la Imagen</label>
+            <ion-input [(ngModel)]="image" class="win-input"></ion-input>
+          </div>
+
+          <div class="field">
+            <label>Rating (1-5)</label>
+            <ion-input type="number" [(ngModel)]="rate" class="win-input"></ion-input>
+          </div>
+
+          <div class="field">
+            <label>Stock Disponible</label>
+            <ion-input type="number" [(ngModel)]="count" class="win-input"></ion-input>
+          </div>
+
+        </div>
+
+        <div class="btn-container">
+          <button class="win-submit" (click)="enviarProductoAlPadre()">
+            Validar Producto
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+</div>

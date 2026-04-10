@@ -1,0 +1,34 @@
+
+
+<div>
+
+  <ion-card-header>
+    <ion-card-title>Información de Destino</ion-card-title>
+  </ion-card-header>
+
+  <ion-item>
+    <ion-label position="stacked">Quien recibe</ion-label>
+    <ion-input [(ngModel)]="nombre" [disabled]="bloqueado"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="stacked">Dirección de entrega</ion-label>
+    <ion-input [(ngModel)]="dir" [disabled]="bloqueado"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="stacked">Teléfono quien recibe</ion-label>
+    <ion-input [(ngModel)]="tel" [disabled]="bloqueado"></ion-input>
+  </ion-item>
+
+  <br>
+
+  <ion-button (click)="bloquear()">
+    Bloquear datos
+  </ion-button>
+
+  <ion-button [disabled]="bloqueado">
+    Entregar
+  </ion-button>
+
+</div>

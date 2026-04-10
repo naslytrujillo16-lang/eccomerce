@@ -1,0 +1,84 @@
+
+
+:host {
+  display: block;
+  margin: 15px 0;
+}
+
+// Estilo de la tarjeta
+ion-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin: 0;
+
+  ion-card-header {
+    background: #3880ff;
+    padding: 15px;
+    border-radius: 10px 10px 0 0;
+
+    ion-card-title {
+      color: white;
+      font-size: 18px;
+      font-weight: 600;
+      text-align: center;
+      margin: 0;
+    }
+  }
+
+  ion-card-content {
+    padding: 15px;
+    background: white;
+    border-radius: 0 0 10px 10px;
+  }
+}
+
+// Estilo para los items (filas de información)
+ion-item {
+  --background: white;
+  --border-color: #e0e0e0;
+  --border-width: 0 0 1px 0;
+  --padding-start: 0;
+  --inner-padding-end: 0;
+  margin-bottom: 8px;
+
+
+  &:last-of-type {
+    --border-width: 0;
+    margin-bottom: 15px;
+  }
+
+  ion-label {
+    color: #333333;
+    font-size: 15px;
+
+    strong {
+      color: #5390fa;
+      font-weight: 400;
+      margin-right: 5px;
+    }
+  }
+}
+
+// Botón de pagar
+ion-button {
+  --background: #697bdb;
+  --color: white;
+  --border-radius: 8px;
+  --box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin: 10px 0 0;
+  height: 35px;
+  font-weight: 400;
+  font-size: 14px;
+
+  
+  &:hover {
+    --background: #697bdb;
+  }
+
+  // Cuando está deshabilitado
+  &[disabled] {
+    --background: #cccccc;
+    opacity: 0.7;
+  }
+}

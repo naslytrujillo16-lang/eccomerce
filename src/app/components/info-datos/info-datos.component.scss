@@ -1,0 +1,79 @@
+
+
+
+// Fondo blanco para el contenedor principal
+:host {
+  display: block;
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 10px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+// Estilo para los items
+ion-item {
+  --background: white;
+  --border-color: #e0e0e0;
+  --border-width: 0 0 1px 0;
+  --padding-start: 0;
+  margin-bottom: 10px;
+
+  // Label flotante
+  ion-label {
+    color: #3880ff !important;
+    font-weight: 500;
+    margin-bottom: 5px;
+  }
+
+  // Inputs
+  ion-input {
+    --background: white;
+    --color: #292929;
+    --padding-start: 5px;
+    margin-top: 5px;
+
+    // Cuando está deshabilitado
+    &[disabled] {
+      --color: #8c8c8c;  
+      opacity: 0.8;
+    }
+  }
+}
+
+// Botones
+ion-button {
+  margin: 10px 5px;
+
+
+  &:first-of-type {
+    --background: #697bdb;
+    --color: white;
+  }
+
+
+  &:last-of-type {
+    --background: #697bdb;
+    --color: white;
+  }
+
+
+  &[disabled] {
+    opacity: 0.5;
+    --background: #cccccc;
+  }
+}
+
+// Separador entre botones
+.br {
+  display: block;
+  height: 10px;
+}
+
+// Para pantallas pequeñas
+@media (max-width: 576px) {
+  ion-button {
+    width: 100%;
+    margin: 5px 0;
+  }
+}
